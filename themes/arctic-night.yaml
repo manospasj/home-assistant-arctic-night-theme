@@ -354,6 +354,8 @@ Arctic Night:
   state-active-color: var(--catppuccin-blue)
 
   sidebar-background-color: var(--catppuccin-crust)
+  ha-tooltip-background-color: var(--catppuccin-surface0)
+  ha-tooltip-text-color: var(--catppuccin-text)
   switch-unchecked-color: var(--catppuccin-overlay0)
   switch-unchecked-button-color: var(--switch-unchecked-color)
   switch-unchecked-track-color: var(--switch-unchecked-color)
@@ -478,10 +480,10 @@ Arctic Night:
   card-person-border-home: var(--catppuccin-teal)
   card-person-border-not_home: var(--catppuccin-peach)
 
-  # Card-mod theme styles
-  card-mod-theme: Arctic Night
-  card-mod-card-yaml: |
-    style: |
+  # UIX theme styles
+  uix-theme: Arctic Night
+  uix-card-yaml: |
+    .: |
       {% if config.type == 'button' and config.entity %}
         {% set domain = config.entity.split('.')[0] %}
         {% set state = states(config.entity) %}
@@ -502,6 +504,7 @@ Arctic Night:
         border-radius: 50%;
         padding: 2px;
         margin: -4px;
+        --ha-tile-icon-border-radius: 50%;
       }
       ha-tile-icon[data-domain="person"][data-state="home"] {
         border: 2px solid var(--card-person-border-home);

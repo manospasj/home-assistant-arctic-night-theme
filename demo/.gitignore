@@ -9,6 +9,8 @@ config/home-assistant.log*
 config/home-assistant_v2.db*
 config/tts/
 config/seed.py
+config/install_uix.py
+config/.cache/
 
 # Runtime .storage files
 config/.storage/auth
@@ -23,6 +25,11 @@ config/.storage/http
 config/.storage/http.auth
 config/.storage/repairs.issue_registry
 config/.storage/trace.saved_traces
+config/.storage/*.migration_backup
+config/.storage/marketplace.*
+# UIX self-registers its lovelace resource at startup, so this file is
+# rewritten on every fresh boot - no need to track it
+config/.storage/lovelace_resources
 
-# Downloaded at runtime by compose entrypoint
-config/www/card-mod.js
+# Installed at runtime by compose entrypoint
+config/custom_components/

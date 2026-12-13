@@ -25,7 +25,7 @@ On first start, 24 hours of realistic temperature and humidity data is automatic
 - **Home Assistant** with the `demo:` integration, which auto-creates ~100 entities (lights, climate, sensors, locks, covers, media players, etc.)
 - **Pre-configured auth** so you can skip onboarding and log in immediately
 - **Arctic Night theme** applied globally via pre-seeded storage
-- **card-mod** auto-downloaded on first start for full theme styling
+- **UIX (UI eXtension)** auto-installed and pre-configured on first start for full theme styling
 - **Showcase dashboard** with:
   - Climate sensors, thermostats, and humidifier
   - Light tiles with brightness sliders

@@ -30,7 +30,7 @@ A sleek, high-contrast dark theme for Home Assistant featuring frost-blue accent
 
 ### Dependencies
 
-This theme requires [card-mod](https://github.com/thomasloven/lovelace-card-mod) for full styling support. Install it via HACS by searching for "card-mod".
+This theme requires [UIX (UI eXtension)](https://uix.lf.technology) for full styling support. Install it via the [Home Assistant Marketplace](https://my.home-assistant.io/redirect/marketplace_repository/?owner=Lint-Free-Technology&repository=uix&category=integration) (the service is added automatically) or via HACS by adding `https://github.com/Lint-Free-Technology/uix` as a custom repository in the **Integration** category. If installed via HACS, add the **UI eXtension** integration once under **Settings > Devices & services** afterwards.
 
 ### Activating the theme
 
